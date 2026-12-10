@@ -13,4 +13,4 @@ spec:
   orphanedResources:
     warn: false
   sourceRepos:
-  - 'https://github.com/georgievlb/affix-infra.git'
+  - 'https://github.com/lbgeorgiev/affix-infra.git'

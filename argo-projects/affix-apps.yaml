@@ -13,4 +13,4 @@ spec:
   orphanedResources:
     warn: false
   sourceRepos:
-  - 'https://github.com/georgievlb/affix-manifests.git'
+  - 'https://github.com/lbgeorgiev/affix-manifests.git'
